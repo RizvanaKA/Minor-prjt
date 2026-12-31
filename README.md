@@ -329,3 +329,7 @@ You can test the REST API using Postman:
 
 Add the license and ownership details applicable to your project before
 publishing it publicly.
+
+## Screenshots
+
+Add the screenshots of the demo of the project.
