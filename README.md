@@ -332,4 +332,4 @@ publishing it publicly.
 
 ## Screenshots
 
-Add the screenshots of the demo of the project.
+Add the screenshots of the project.
